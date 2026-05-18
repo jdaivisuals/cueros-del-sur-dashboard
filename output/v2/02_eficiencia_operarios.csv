@@ -1,0 +1,21 @@
+id_operario,nombre,apellidos,seccion,desviacion_media_pct,pct_rechazo,unidades_ok,unidades_rechazo,tiempo_real_total
+OP007,Lucía,Romero Gil,Acabado,-78.07,3.26,2109,71,721.96
+OP012,Diego,Suárez Iglesias,Corte,-77.73,3.39,2821,99,983.69
+OP003,Carmen,Martínez Ruiz,Acabado,-77.36,4.00,1968,82,624.24
+OP006,Manuel,Muñoz Álvarez,Montaje,-77.05,4.15,1850,80,492.07
+OP014,Rafael,Ortiz Núñez,Montaje,-76.42,3.94,2046,84,791.73
+OP016,Miguel,Cano Reyes,Corte,-76.04,3.01,1770,55,516.53
+OP011,Ana,Ramos Delgado,Acabado,-75.38,3.19,2338,77,838.09
+OP019,Beatriz,Gallego Soto,Acabado,-75.14,3.05,2603,82,1074.73
+OP005,Isabel,Jiménez Moreno,Aparado,-74.93,3.45,2293,82,951.28
+OP017,Elena,Vargas Marín,Aparado,-74.66,3.95,1801,74,805.78
+OP015,Cristina,Pascual Bravo,Acabado,-73.97,3.04,2167,68,843.19
+OP010,Juan,Ortega Castro,Montaje,-73.64,3.61,2694,101,1004.03
+OP020,Pablo,Crespo Bernal,Corte,-73.59,3.81,2169,86,855.83
+OP004,José,Fernández Sánchez,Corte,-73.40,3.47,1810,65,897.04
+OP002,Antonio,Rodríguez Pérez,Montaje,-72.95,3.48,2080,75,874.35
+OP001,María,García López,Aparado,-71.92,3.31,1987,68,833.02
+OP013,Pilar,Méndez Cabrera,Aparado,-71.56,3.67,3097,118,1237.03
+OP009,Rocío,Domínguez Vega,Aparado,-71.35,3.57,1972,73,789.16
+OP018,Sergio,Lozano Aguilar,Montaje,-71.13,3.01,2478,77,1292.07
+OP008,Francisco,Navarro Torres,Corte,-70.60,3.64,2592,98,1163.66

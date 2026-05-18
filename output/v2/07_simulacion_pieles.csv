@@ -1,0 +1,5 @@
+escenario,piel_sustituida,multiplicador_merma,coste_material,coste_mo,coste_merma,coste_total,precio_venta,margen_eur,margen_pct,delta_coste_vs_base,delta_margen_vs_base,supuesto_merma
+BASE (piel actual),Piel vacuno full grain negro (MAT002),1.0,186.1643,7.5795,49.7371,243.4809,228.4265,-15.0544,-6.5905,-0.0,-0.0,Coste merma = merma total PRD001 (348.16€) / 7 incidencias históricas
+MAT004 - Sin cambio merma,Piel vacuno corregida negro (MAT004),1.0,99.3911,7.5795,49.7371,156.7077,228.4265,71.7188,31.3969,-86.7732,86.7732,Coste merma = merma total PRD001 (348.16€) / 7 incidencias históricas
+MAT004 - Merma +10%,Piel vacuno corregida negro (MAT004),1.1,99.3911,7.5795,54.7108,161.6814,228.4265,66.7451,29.2195,-81.7995,81.7995,Coste merma = merma total PRD001 (348.16€) / 7 incidencias históricas
+MAT004 - Merma +20%,Piel vacuno corregida negro (MAT004),1.2,99.3911,7.5795,59.6845,166.6551,228.4265,61.7714,27.0421,-76.8258,76.8258,Coste merma = merma total PRD001 (348.16€) / 7 incidencias históricas

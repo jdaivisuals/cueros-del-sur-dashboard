@@ -1,0 +1,21 @@
+id_producto,nombre,categoria,gama,coste_material_unitario,coste_mo_unitario,coste_total_real,precio_venta_pvp,precio_efectivo_medio,margen_bruto_eur,margen_pct
+PRD008,Mochila Casual Tarifa,Mochila,Standard,118.42,9.7299,128.1499,240.0,108.8607,-19.2893,-17.7192
+PRD004,Bolso Hobo Málaga,Bolso,Premium,234.9753,9.2381,244.2134,410.0,210.2312,-33.9822,-16.1642
+PRD006,Bolso Shopper Ronda,Bolso,Standard,105.1623,5.2472,110.4095,175.0,120.4177,10.0082,8.3113
+PRD007,Mochila Ejecutiva Córdoba,Mochila,Premium,195.3822,10.9394,206.3216,495.0,237.3933,31.0717,13.0887
+PRD001,Bolso Tote Sevilla,Bolso,Premium,186.1643,7.5795,193.7438,380.0,228.4265,34.6827,15.1833
+PRD005,Bolso Bucket Jerez,Bolso,Standard,75.5855,6.2842,81.8697,195.0,102.8616,20.9919,20.4079
+PRD019,Portadocumentos Ejecutivo,Accesorio,Premium,125.0037,7.6,132.6037,295.0,176.9443,44.3406,25.0591
+PRD016,Neceser Viaje,Accesorio,Standard,29.4703,3.7839,33.2542,85.0,44.4628,11.2086,25.209
+PRD020,Riñonera Urbana,Bolso,Standard,51.9176,4.704,56.6216,125.0,77.9305,21.309,27.3436
+PRD018,Funda iPad Piel,Accesorio,Premium,46.5966,4.2582,50.8548,165.0,77.0541,26.1993,34.0012
+PRD002,Bolso Tote Granada,Bolso,Standard,91.1251,6.6381,97.7632,220.0,148.5798,50.8166,34.2016
+PRD010,Cartera Bifold Hombre Eco,Cartera,Standard,14.7926,2.4029,17.1955,75.0,32.1156,14.9201,46.4576
+PRD003,Bolso Crossbody Cádiz,Bolso,Premium,122.175,6.4031,128.5781,320.0,257.2507,128.6726,50.0184
+PRD015,Cinturón Reversible Lujo,Cinturón,Premium,42.6741,2.4118,45.0859,145.0,93.1385,48.0526,51.5926
+PRD013,Cinturón Clásico 35mm,Cinturón,Premium,24.157,1.5796,25.7366,95.0,55.2275,29.4909,53.399
+PRD014,Cinturón Casual 30mm,Cinturón,Standard,13.4544,1.4501,14.9045,55.0,32.004,17.0995,53.4293
+PRD011,Cartera Mujer Larga,Cartera,Premium,45.2281,3.6571,48.8852,185.0,115.9461,67.0608,57.838
+PRD009,Cartera Bifold Hombre,Cartera,Premium,24.5522,2.6661,27.2183,145.0,75.8533,48.635,64.1172
+PRD017,Llavero Piel Premium,Accesorio,Premium,7.6707,0.6657,8.3364,32.0,26.1087,17.7723,68.0705
+PRD012,Tarjetero Slim,Cartera,Standard,8.7135,1.2371,9.9506,55.0,35.9958,26.0452,72.3563

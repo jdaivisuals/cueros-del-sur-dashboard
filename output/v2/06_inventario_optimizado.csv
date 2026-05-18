@@ -1,0 +1,41 @@
+id_material,nombre,categoria,unidad_medida,stock_actual,stock_minimo,rotacion_media_dias,consumo_diario,cobertura_dias,capital_inmovilizado_eur,precio_ultimo_compra,estado,alerta
+MAT002,Piel vacuno full grain negro,Piel,pie2,338,26,23,2.8609,118.1434,4650.711,13.7595,OK,Normal
+MAT003,Piel vacuno full grain cognac,Piel,pie2,24,22,24,0.2743,87.5082,252.8376,10.5349,OK,Normal
+MAT004,Piel vacuno corregida negro,Piel,pie2,227,73,58,1.6774,135.3315,1410.578,6.214,OK,Normal
+MAT005,Piel vacuno corregida marrón,Piel,pie2,280,35,42,2.2266,125.7496,1762.516,6.2947,OK,Normal
+MAT006,Piel vacuno nubuck,Piel,pie2,359,80,29,2.1094,170.1913,3532.0933,9.8387,OK,Normal
+MAT007,Piel vacuno semianilina cognac,Piel,pie2,355,46,90,2.6301,134.9736,3783.235,10.657,OK,Normal
+MAT008,Piel cordero napa negro,Piel,pie2,154,21,63,3.3004,46.6611,2313.7884,15.0246,OK,Normal
+MAT009,Piel cordero napa beige,Piel,pie2,339,32,76,2.1308,159.0952,5833.4442,17.2078,OK,Normal
+MAT010,Piel cabra texturizada,Piel,pie2,318,54,87,2.6315,120.8424,2538.5622,7.9829,OK,Normal
+MAT011,Piel cabra lisa,Piel,pie2,214,37,23,1.9509,109.6919,1540.8642,7.2003,OK,Normal
+MAT012,Piel grabada cocodrilo (vacuno),Piel,pie2,368,85,89,2.1489,171.2531,4551.6816,12.3687,OK,Normal
+MAT013,Piel python (exótica),Piel,pie2,144,35,24,2.578,55.8579,7278.0048,50.5417,OK,Normal
+MAT014,Piel charol negro,Piel,pie2,254,33,35,3.0115,84.3446,3871.0108,15.2402,OK,Normal
+MAT015,Piel ante,Piel,pie2,102,97,43,1.9493,52.3256,811.2774,7.9537,OK,Normal
+MAT016,Hebilla metálica dorada 25mm,Herraje,ud,498,86,35,9.3473,53.2777,697.2498,1.4001,OK,Normal
+MAT017,Hebilla metálica plateada 25mm,Herraje,ud,360,65,62,10.2279,35.1978,468.72,1.302,OK,Normal
+MAT018,Hebilla maciza latón 35mm,Herraje,ud,82,57,15,9.0024,9.1087,303.5968,3.7024,OK,Normal
+MAT019,Mosquetón giratorio dorado,Herraje,ud,254,90,36,7.3878,34.3809,222.8596,0.8774,OK,Normal
+MAT020,Anilla en D 20mm,Herraje,ud,169,81,40,8.6253,19.5935,82.5227,0.4883,OK,Normal
+MAT022,Remache decorativo dorado,Herraje,ud,427,34,83,3.7816,112.9145,71.3944,0.1672,OK,Normal
+MAT025,Broche presión,Herraje,ud,329,52,39,5.7924,56.7989,139.0683,0.4227,OK,Normal
+MAT026,Cremallera YKK metálica 20cm,Cremallera,ud,500,78,47,12.4308,40.2227,820.55,1.6411,OK,Normal
+MAT027,Cremallera YKK metálica 30cm,Cremallera,ud,237,53,16,11.315,20.9456,486.8217,2.0541,OK,Normal
+MAT028,Cremallera YKK plástica 15cm,Cremallera,ud,416,32,32,9.2995,44.7335,304.096,0.731,OK,Normal
+MAT029,Forro algodón sarga beige,Forro,m2,436,25,47,12.2315,35.6457,1967.5372,4.5127,OK,Normal
+MAT030,Forro algodón sarga negro,Forro,m2,410,66,50,12.6158,32.4991,1828.846,4.4606,OK,Normal
+MAT031,Forro seda jacquard,Forro,m2,378,74,24,7.3759,51.248,8008.0056,21.1852,OK,Normal
+MAT032,Forro microfibra premium,Forro,m2,435,32,15,13.3842,32.5009,4584.204,10.5384,OK,Normal
+MAT033,Hilo poliéster encerado marrón,Hilo,m,436,21,27,11.7625,37.0669,10.3768,0.0238,OK,Normal
+MAT034,Hilo poliéster encerado negro,Hilo,m,168,41,55,8.4857,19.7981,3.8808,0.0231,OK,Normal
+MAT035,Hilo lino natural,Hilo,m,489,76,89,15.0215,32.5534,27.1395,0.0555,OK,Normal
+MAT036,Pegamento contacto industrial,Adhesivo,kg,449,54,21,8.7411,51.3668,3382.4517,7.5333,OK,Normal
+MAT037,Tinte cantos marrón,Acabado,l,417,67,53,5.0274,82.9447,5476.7112,13.1336,OK,Normal
+MAT038,Tinte cantos negro,Acabado,l,58,43,61,8.2232,7.0533,800.1738,13.7961,OK,Normal
+MAT039,Caja embalaje individual,Embalaje,ud,492,71,68,9.2482,53.1995,632.6628,1.2859,OK,Normal
+MAT040,Bolsa polvo algodón,Embalaje,ud,427,54,59,9.0298,47.2877,377.7669,0.8847,OK,Normal
+MAT001,Piel vacuno full grain marrón,Piel,pie2,24,99,86,3.1335,7.6592,319.9464,13.3311,BAJO,BAJO MINIMO
+MAT021,Cierre magnético oculto,Herraje,ud,6,20,21,6.6826,0.8979,13.359,2.2265,BAJO,BAJO MINIMO
+MAT023,Patas metálicas para bolso,Herraje,ud,76,83,21,8.1289,9.3494,58.4212,0.7687,BAJO,BAJO MINIMO
+MAT024,Placa logo grabada,Herraje,ud,38,85,22,15.2959,2.4843,78.2458,2.0591,BAJO,BAJO MINIMO

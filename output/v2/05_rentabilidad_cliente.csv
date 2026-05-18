@@ -1,0 +1,16 @@
+id_cliente,nombre,tipo,ingresos_totales,costes_totales,margen_absoluto,unidades,margen_pct
+CLI015,Pop-up Ibiza Verano,Retail temporal,85598.1,44794.19,40803.91,512,47.67
+CLI010,Amazon Marketplace,Marketplace,46773.09,25235.2,21537.89,239,46.05
+CLI005,Tienda online propia,Retail directo,35296.53,14759.51,20537.02,305,58.18
+CLI012,Hotel Boutique Marbella,Corporativo,28965.96,17535.29,11430.67,192,39.46
+CLI007,Boutique Marbella,Mayorista,37861.88,27852.77,10009.11,381,26.44
+CLI001,Boutique Lujo Madrid,Mayorista,32394.3,23246.44,9147.86,269,28.24
+CLI013,Boutique Tokyo,Mayorista,23092.03,18307.78,4784.25,198,20.72
+CLI011,Farfetch,Marketplace lujo,12782.64,8233.89,4548.75,161,35.59
+CLI002,El Corte Inglés,Gran Distribución,26075.19,22304.85,3770.34,270,14.46
+CLI004,Selfridges London,Gran Distribución,28063.31,26873.42,1189.89,379,4.24
+CLI014,Department Store NY,Gran Distribución,16614.82,15749.2,865.62,286,5.21
+CLI003,Galeries Lafayette,Gran Distribución,21864.74,22345.46,-480.72,240,-2.2
+CLI006,Outlet Las Rozas,Outlet,11213.02,13547.68,-2334.66,148,-20.82
+CLI008,Distribuidor Italia,Distribuidor,17790.46,21159.55,-3369.09,246,-18.94
+CLI009,Distribuidor Alemania,Distribuidor,35427.24,40071.86,-4644.62,405,-13.11

@@ -1,0 +1,89 @@
+/* Cueros del Sur — Estilos globales */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+/* KPI cards */
+[data-testid="metric-container"] {
+    background: white;
+    border-radius: 10px;
+    padding: 12px 16px;
+    box-shadow: 0 1px 4px rgba(93, 64, 55, 0.12);
+    border-left: 4px solid #5D4037;
+}
+
+/* Alerta ALTA */
+.alert-alta {
+    background: #FFEBEE;
+    border-left: 4px solid #C62828;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+}
+
+/* Alerta MEDIA */
+.alert-media {
+    background: #FFF3E0;
+    border-left: 4px solid #F57C00;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+}
+
+/* Alerta BAJA */
+.alert-baja {
+    background: #E3F2FD;
+    border-left: 4px solid #1976D2;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+}
+
+/* Tarjeta de recomendación (extensión de alert-*) */
+.rec-card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.rec-card-row {
+    font-size: 0.88em;
+    margin-top: 4px;
+    color: #3E2723;
+}
+
+/* Sección formativa */
+.seccion-formativa {
+    background: white;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(93, 64, 55, 0.08);
+}
+
+.pregunta-inicial {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #5D4037;
+    margin-bottom: 12px;
+}
+
+/* Tabla interactiva */
+.stDataFrame {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Header logo área */
+.logo-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0 16px 0;
+    border-bottom: 2px solid #D7CCC8;
+    margin-bottom: 20px;
+}
